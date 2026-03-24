@@ -1,0 +1,19 @@
+{
+  "vertical": "skincare",
+  "brands": ["CeraVe", "The Ordinary", "Drunk Elephant", "Topicals",
+  "Bubble",
+  "Starface",
+  "Dieux Skin",
+  "Tower 28",
+  "Cocokind"],
+  "models": [
+    { "id": "gemini-3.1-flash-lite-preview", "label": "Gemini 3.1 Flash Lite" }
+  ],
+  "scoring_model_id": "gemini-3.1-flash-lite-preview",
+  "repetitions": 5,
+  "temperature": { "modal": 0.0, "variance": 1.0 },
+  "output_dir": "./results",
+  "concurrency_per_model": 3,
+  "api_timeout_ms": 30000,
+  "max_retries": 3
+}
